@@ -1,0 +1,70 @@
+header{
+  background-color: teal;
+  font-family:Lucida Handwriting ;
+  margin: -8px;
+  padding: 1pt 1pt;
+  margin-top: -8px;
+  color:beige;
+  font-weight: 2rem;
+}
+body{
+  background-color: rgb(246, 236, 221);
+}
+button{
+  
+  background-color: teal;
+  color:beige;
+  border-color: teal;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 1.5rem;
+  font-size: 1.2rem;
+  gap: 15px;
+  margin-top: 15px;
+}
+.button:hover {
+  background-color: #005bb5; 
+}
+.container{
+  display: flex; /* Enable Flexbox */
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+  height: 80vh; /* Full page height */
+  flex-direction: row; /* Stack buttons vertically (optional) */
+  gap: 15px;
+}
+.form-container {
+  width: 40%;
+  margin: auto;
+  padding: 20px;
+  border-radius: 5px;
+  background-color: rgb(75, 177, 177);
+  top:50%;
+  left:50%;
+  position: absolute;
+  transform: translate(-50%,-50%);
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+
+  font-weight: bold;
+}
+
+input {
+  width: 90%;
+  padding: 8px;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+}
+.search{
+  top:50%;
+  left:50%;
+  position: absolute;
+  transform: translate(-50%,-50%);
+  
+}
